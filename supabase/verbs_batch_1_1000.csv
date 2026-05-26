@@ -1,0 +1,1001 @@
+v1,v2,v3,meaning_id,level,category,verb_type,batch_number,is_active
+be,was/were,been,menjadi/berada,A1,daily,irregular,1,True
+become,became,become,menjadi,A2,daily,irregular,1,True
+begin,began,begun,memulai,A1,daily,irregular,1,True
+bend,bent,bent,membengkokkan,B1,action,irregular,1,True
+bet,bet,bet,bertaruh,B1,daily,irregular,1,True
+bite,bit,bitten,menggigit,A2,action,irregular,1,True
+bleed,bled,bled,berdarah,B1,body,irregular,1,True
+blow,blew,blown,meniup,A2,action,irregular,1,True
+break,broke,broken,memecahkan/merusak,A1,daily,irregular,1,True
+bring,brought,brought,membawa,A1,daily,irregular,1,True
+broadcast,broadcast,broadcast,menyiarkan,B1,media,irregular,1,True
+build,built,built,membangun,A1,work,irregular,1,True
+burn,burned/burnt,burned/burnt,membakar,A2,action,irregular,1,True
+burst,burst,burst,meledak,B1,action,irregular,1,True
+buy,bought,bought,membeli,A1,daily,irregular,1,True
+catch,caught,caught,menangkap,A1,daily,irregular,1,True
+choose,chose,chosen,memilih,A1,daily,irregular,1,True
+come,came,come,datang,A1,daily,irregular,1,True
+cost,cost,cost,berharga,A1,business,irregular,1,True
+cut,cut,cut,memotong,A1,daily,irregular,1,True
+deal,dealt,dealt,menangani/berurusan,B1,work,irregular,1,True
+dig,dug,dug,menggali,A2,action,irregular,1,True
+do,did,done,melakukan,A1,daily,irregular,1,True
+draw,drew,drawn,menggambar/menarik,A1,art,irregular,1,True
+dream,dreamed/dreamt,dreamed/dreamt,bermimpi,A2,daily,irregular,1,True
+drink,drank,drunk,minum,A1,daily,irregular,1,True
+drive,drove,driven,mengemudi,A1,travel,irregular,1,True
+eat,ate,eaten,makan,A1,daily,irregular,1,True
+fall,fell,fallen,jatuh,A1,daily,irregular,1,True
+feed,fed,fed,memberi makan,A2,daily,irregular,1,True
+feel,felt,felt,merasa,A1,emotion,irregular,1,True
+fight,fought,fought,bertarung,A2,action,irregular,1,True
+find,found,found,menemukan,A1,daily,irregular,1,True
+fit,fit/fitted,fit/fitted,cocok/muat,A2,daily,irregular,1,True
+flee,fled,fled,melarikan diri,B2,action,irregular,1,True
+fly,flew,flown,terbang,A1,travel,irregular,1,True
+forbid,forbade,forbidden,melarang,B2,law,irregular,1,True
+forget,forgot,forgotten,melupakan,A1,daily,irregular,1,True
+forgive,forgave,forgiven,memaafkan,B1,emotion,irregular,1,True
+freeze,froze,frozen,membeku,A2,weather,irregular,1,True
+get,got,gotten/got,mendapatkan,A1,daily,irregular,1,True
+give,gave,given,memberi,A1,daily,irregular,1,True
+go,went,gone,pergi,A1,daily,irregular,1,True
+grow,grew,grown,tumbuh,A1,nature,irregular,1,True
+hang,hung,hung,menggantung,A2,daily,irregular,1,True
+have,had,had,memiliki,A1,daily,irregular,1,True
+hear,heard,heard,mendengar,A1,sense,irregular,1,True
+hide,hid,hidden,menyembunyikan,A2,action,irregular,1,True
+hit,hit,hit,memukul,A1,action,irregular,1,True
+hold,held,held,memegang,A1,daily,irregular,1,True
+hurt,hurt,hurt,menyakiti/terluka,A1,body,irregular,1,True
+keep,kept,kept,menjaga/menyimpan,A1,daily,irregular,1,True
+know,knew,known,mengetahui,A1,daily,irregular,1,True
+lay,laid,laid,meletakkan,B1,daily,irregular,1,True
+lead,led,led,memimpin,A2,work,irregular,1,True
+learn,learned/learnt,learned/learnt,belajar,A1,education,irregular,1,True
+leave,left,left,meninggalkan,A1,daily,irregular,1,True
+lend,lent,lent,meminjamkan,B1,finance,irregular,1,True
+let,let,let,membiarkan,A1,daily,irregular,1,True
+lie,lay,lain,berbaring,B1,daily,irregular,1,True
+light,lit/lighted,lit/lighted,menyalakan,A2,daily,irregular,1,True
+lose,lost,lost,kehilangan,A1,daily,irregular,1,True
+make,made,made,membuat,A1,daily,irregular,1,True
+mean,meant,meant,berarti/bermaksud,A1,daily,irregular,1,True
+meet,met,met,bertemu,A1,social,irregular,1,True
+pay,paid,paid,membayar,A1,finance,irregular,1,True
+put,put,put,menaruh,A1,daily,irregular,1,True
+quit,quit,quit,berhenti,B1,work,irregular,1,True
+read,read,read,membaca,A1,education,irregular,1,True
+ride,rode,ridden,mengendarai,A1,travel,irregular,1,True
+ring,rang,rung,berdering,A2,daily,irregular,1,True
+rise,rose,risen,naik/bangkit,B1,action,irregular,1,True
+run,ran,run,berlari/menjalankan,A1,daily,irregular,1,True
+say,said,said,mengatakan,A1,daily,irregular,1,True
+see,saw,seen,melihat,A1,sense,irregular,1,True
+seek,sought,sought,mencari,B2,academic,irregular,1,True
+sell,sold,sold,menjual,A1,business,irregular,1,True
+send,sent,sent,mengirim,A1,daily,irregular,1,True
+set,set,set,mengatur/meletakkan,A2,daily,irregular,1,True
+shake,shook,shaken,mengguncang,A2,action,irregular,1,True
+shine,shone,shone,bersinar,B1,nature,irregular,1,True
+shoot,shot,shot,menembak/memotret,B1,action,irregular,1,True
+show,showed,shown/showed,menunjukkan,A1,daily,irregular,1,True
+shut,shut,shut,menutup,A2,daily,irregular,1,True
+sing,sang,sung,bernyanyi,A1,art,irregular,1,True
+sink,sank,sunk,tenggelam,B1,travel,irregular,1,True
+sit,sat,sat,duduk,A1,daily,irregular,1,True
+sleep,slept,slept,tidur,A1,daily,irregular,1,True
+slide,slid,slid,meluncur,B1,action,irregular,1,True
+speak,spoke,spoken,berbicara,A1,communication,irregular,1,True
+spend,spent,spent,menghabiskan/membelanjakan,A1,finance,irregular,1,True
+spin,spun,spun,berputar,B1,action,irregular,1,True
+stand,stood,stood,berdiri,A1,daily,irregular,1,True
+steal,stole,stolen,mencuri,B1,law,irregular,1,True
+stick,stuck,stuck,menempel,B1,daily,irregular,1,True
+strike,struck,struck,memukul/menyerang,B2,action,irregular,1,True
+swear,swore,sworn,bersumpah,B2,communication,irregular,1,True
+sweep,swept,swept,menyapu,A2,daily,irregular,1,True
+swim,swam,swum,berenang,A1,sport,irregular,1,True
+swing,swung,swung,berayun,B1,action,irregular,1,True
+take,took,taken,mengambil,A1,daily,irregular,1,True
+teach,taught,taught,mengajar,A1,education,irregular,1,True
+tear,tore,torn,merobek,B1,action,irregular,1,True
+tell,told,told,memberi tahu,A1,communication,irregular,1,True
+think,thought,thought,berpikir,A1,daily,irregular,1,True
+throw,threw,thrown,melempar,A1,action,irregular,1,True
+understand,understood,understood,memahami,A1,education,irregular,1,True
+wake,woke,woken,bangun/membangunkan,A1,daily,irregular,1,True
+wear,wore,worn,memakai,A1,daily,irregular,1,True
+win,won,won,menang,A1,sport,irregular,1,True
+write,wrote,written,menulis,A1,education,irregular,1,True
+accept,accepted,accepted,menerima,A2,social,regular,1,True
+achieve,achieved,achieved,mencapai,B1,work,regular,1,True
+act,acted,acted,bertindak/berakting,A2,art,regular,1,True
+add,added,added,menambahkan,A1,daily,regular,1,True
+adjust,adjusted,adjusted,menyesuaikan,B1,work,regular,1,True
+admire,admired,admired,mengagumi,B1,emotion,regular,1,True
+admit,admitted,admitted,mengakui,B1,communication,regular,1,True
+advise,advised,advised,menasihati,B1,communication,regular,1,True
+afford,afforded,afforded,mampu membayar,B1,finance,regular,1,True
+agree,agreed,agreed,setuju,A1,communication,regular,1,True
+allow,allowed,allowed,mengizinkan,A2,law,regular,1,True
+answer,answered,answered,menjawab,A1,communication,regular,1,True
+appear,appeared,appeared,muncul/tampak,A2,daily,regular,1,True
+apply,applied,applied,melamar/menerapkan,A2,work,regular,1,True
+argue,argued,argued,berdebat,A2,communication,regular,1,True
+arrange,arranged,arranged,mengatur,A2,work,regular,1,True
+arrive,arrived,arrived,tiba,A1,travel,regular,1,True
+ask,asked,asked,bertanya/meminta,A1,communication,regular,1,True
+attack,attacked,attacked,menyerang,B1,action,regular,1,True
+avoid,avoided,avoided,menghindari,A2,daily,regular,1,True
+bake,baked,baked,memanggang,A2,food,regular,1,True
+balance,balanced,balanced,menyeimbangkan,B1,daily,regular,1,True
+ban,banned,banned,melarang,B1,law,regular,1,True
+bathe,bathed,bathed,mandi/memandikan,A2,daily,regular,1,True
+beg,begged,begged,memohon,B1,communication,regular,1,True
+believe,believed,believed,percaya,A1,emotion,regular,1,True
+belong,belonged,belonged,milik/termasuk,A2,daily,regular,1,True
+blame,blamed,blamed,menyalahkan,B1,communication,regular,1,True
+boil,boiled,boiled,merebus/mendidih,A2,food,regular,1,True
+borrow,borrowed,borrowed,meminjam,A2,finance,regular,1,True
+bother,bothered,bothered,mengganggu,B1,social,regular,1,True
+bounce,bounced,bounced,memantul,B1,action,regular,1,True
+brush,brushed,brushed,menyikat,A1,daily,regular,1,True
+call,called,called,memanggil/menelpon,A1,communication,regular,1,True
+cancel,canceled,canceled,membatalkan,A2,work,regular,1,True
+carry,carried,carried,membawa,A1,daily,regular,1,True
+celebrate,celebrated,celebrated,merayakan,A2,social,regular,1,True
+change,changed,changed,mengubah/berubah,A1,daily,regular,1,True
+check,checked,checked,memeriksa,A1,work,regular,1,True
+clean,cleaned,cleaned,membersihkan,A1,daily,regular,1,True
+climb,climbed,climbed,memanjat,A2,sport,regular,1,True
+close,closed,closed,menutup,A1,daily,regular,1,True
+collect,collected,collected,mengumpulkan,A2,daily,regular,1,True
+compare,compared,compared,membandingkan,B1,academic,regular,1,True
+complain,complained,complained,mengeluh,B1,communication,regular,1,True
+complete,completed,completed,menyelesaikan,A2,work,regular,1,True
+confirm,confirmed,confirmed,mengonfirmasi,B1,work,regular,1,True
+connect,connected,connected,menghubungkan,A2,technology,regular,1,True
+consider,considered,considered,mempertimbangkan,B1,academic,regular,1,True
+continue,continued,continued,melanjutkan,A2,work,regular,1,True
+cook,cooked,cooked,memasak,A1,food,regular,1,True
+copy,copied,copied,menyalin,A1,technology,regular,1,True
+count,counted,counted,menghitung,A1,education,regular,1,True
+cover,covered,covered,menutupi,A2,daily,regular,1,True
+create,created,created,menciptakan,A2,work,regular,1,True
+cry,cried,cried,menangis,A1,emotion,regular,1,True
+damage,damaged,damaged,merusak,B1,daily,regular,1,True
+dance,danced,danced,menari,A1,art,regular,1,True
+decide,decided,decided,memutuskan,A2,daily,regular,1,True
+deliver,delivered,delivered,mengirimkan,B1,work,regular,1,True
+depend,depended,depended,bergantung,B1,academic,regular,1,True
+describe,described,described,menggambarkan/menjelaskan,A2,communication,regular,1,True
+design,designed,designed,merancang,B1,work,regular,1,True
+destroy,destroyed,destroyed,menghancurkan,B1,action,regular,1,True
+develop,developed,developed,mengembangkan,B1,work,regular,1,True
+discuss,discussed,discussed,mendiskusikan,A2,communication,regular,1,True
+divide,divided,divided,membagi,A2,education,regular,1,True
+dress,dressed,dressed,berpakaian/memakaikan,A1,daily,regular,1,True
+drop,dropped,dropped,menjatuhkan,A2,daily,regular,1,True
+earn,earned,earned,menghasilkan uang,A2,finance,regular,1,True
+educate,educated,educated,mendidik,B1,education,regular,1,True
+employ,employed,employed,mempekerjakan,B1,work,regular,1,True
+encourage,encouraged,encouraged,mendorong/menyemangati,B1,communication,regular,1,True
+enjoy,enjoyed,enjoyed,menikmati,A1,emotion,regular,1,True
+enter,entered,entered,masuk,A1,daily,regular,1,True
+escape,escaped,escaped,melarikan diri,B1,action,regular,1,True
+examine,examined,examined,memeriksa,B1,academic,regular,1,True
+explain,explained,explained,menjelaskan,A2,communication,regular,1,True
+explore,explored,explored,menjelajahi,B1,travel,regular,1,True
+fail,failed,failed,gagal,A2,education,regular,1,True
+film,filmed,filmed,memfilmkan,B1,media,regular,1,True
+finish,finished,finished,menyelesaikan,A1,daily,regular,1,True
+fix,fixed,fixed,memperbaiki,A2,work,regular,1,True
+fold,folded,folded,melipat,A2,daily,regular,1,True
+follow,followed,followed,mengikuti,A1,daily,regular,1,True
+force,forced,forced,memaksa,B1,law,regular,1,True
+form,formed,formed,membentuk,B1,academic,regular,1,True
+found,founded,founded,mendirikan,B2,business,regular,1,True
+gather,gathered,gathered,berkumpul/mengumpulkan,B1,social,regular,1,True
+guess,guessed,guessed,menebak,A2,daily,regular,1,True
+guide,guided,guided,memandu,B1,travel,regular,1,True
+handle,handled,handled,menangani,B1,work,regular,1,True
+happen,happened,happened,terjadi,A1,daily,regular,1,True
+help,helped,helped,membantu,A1,daily,regular,1,True
+hope,hoped,hoped,berharap,A1,emotion,regular,1,True
+hug,hugged,hugged,memeluk,A2,social,regular,1,True
+identify,identified,identified,mengidentifikasi,B1,academic,regular,1,True
+imagine,imagined,imagined,membayangkan,A2,emotion,regular,1,True
+improve,improved,improved,meningkatkan,A2,work,regular,1,True
+include,included,included,termasuk/menyertakan,A2,academic,regular,1,True
+increase,increased,increased,meningkat,A2,business,regular,1,True
+inform,informed,informed,menginformasikan,B1,communication,regular,1,True
+invite,invited,invited,mengundang,A2,social,regular,1,True
+join,joined,joined,bergabung,A1,social,regular,1,True
+jump,jumped,jumped,melompat,A1,action,regular,1,True
+kick,kicked,kicked,menendang,A1,sport,regular,1,True
+kiss,kissed,kissed,mencium,A2,social,regular,1,True
+knock,knocked,knocked,mengetuk,A2,daily,regular,1,True
+land,landed,landed,mendarat,A2,travel,regular,1,True
+last,lasted,lasted,bertahan,A2,daily,regular,1,True
+laugh,laughed,laughed,tertawa,A1,emotion,regular,1,True
+listen,listened,listened,mendengarkan,A1,communication,regular,1,True
+live,lived,lived,tinggal/hidup,A1,daily,regular,1,True
+load,loaded,loaded,memuat,B1,technology,regular,1,True
+lock,locked,locked,mengunci,A2,daily,regular,1,True
+look,looked,looked,melihat/tampak,A1,sense,regular,1,True
+love,loved,loved,mencintai,A1,emotion,regular,1,True
+manage,managed,managed,mengelola,A2,work,regular,1,True
+mark,marked,marked,menandai,A2,education,regular,1,True
+measure,measured,measured,mengukur,B1,academic,regular,1,True
+mention,mentioned,mentioned,menyebutkan,A2,communication,regular,1,True
+miss,missed,missed,merindukan/melewatkan,A1,emotion,regular,1,True
+mix,mixed,mixed,mencampur,A2,food,regular,1,True
+move,moved,moved,bergerak/memindahkan,A1,daily,regular,1,True
+name,named,named,menamai,A2,communication,regular,1,True
+need,needed,needed,membutuhkan,A1,daily,regular,1,True
+notice,noticed,noticed,memperhatikan,A2,sense,regular,1,True
+offer,offered,offered,menawarkan,A2,business,regular,1,True
+open,opened,opened,membuka,A1,daily,regular,1,True
+order,ordered,ordered,memesan/memerintah,A2,business,regular,1,True
+organize,organized,organized,mengorganisasi,B1,work,regular,1,True
+own,owned,owned,memiliki,A2,business,regular,1,True
+paint,painted,painted,melukis/mengecat,A1,art,regular,1,True
+park,parked,parked,memarkir,A2,travel,regular,1,True
+pass,passed,passed,melewati/lulus,A1,education,regular,1,True
+phone,phoned,phoned,menelpon,A1,communication,regular,1,True
+pick,picked,picked,memilih/memetik,A1,daily,regular,1,True
+plan,planned,planned,merencanakan,A1,work,regular,1,True
+plant,planted,planted,menanam,A2,nature,regular,1,True
+play,played,played,bermain,A1,sport,regular,1,True
+point,pointed,pointed,menunjuk,A1,communication,regular,1,True
+practice,practiced,practiced,berlatih,A2,education,regular,1,True
+prefer,preferred,preferred,lebih suka,A2,emotion,regular,1,True
+prepare,prepared,prepared,mempersiapkan,A2,work,regular,1,True
+present,presented,presented,mempresentasikan,B1,work,regular,1,True
+press,pressed,pressed,menekan,A2,technology,regular,1,True
+prevent,prevented,prevented,mencegah,B1,health,regular,1,True
+print,printed,printed,mencetak,A2,technology,regular,1,True
+produce,produced,produced,menghasilkan,B1,business,regular,1,True
+promise,promised,promised,berjanji,A2,communication,regular,1,True
+protect,protected,protected,melindungi,A2,law,regular,1,True
+pull,pulled,pulled,menarik,A1,action,regular,1,True
+push,pushed,pushed,mendorong,A1,action,regular,1,True
+rain,rained,rained,hujan,A1,weather,regular,1,True
+reach,reached,reached,mencapai,A2,travel,regular,1,True
+realize,realized,realized,menyadari,A2,emotion,regular,1,True
+receive,received,received,menerima,A2,business,regular,1,True
+recognize,recognized,recognized,mengenali,B1,sense,regular,1,True
+record,recorded,recorded,merekam,A2,media,regular,1,True
+reduce,reduced,reduced,mengurangi,B1,business,regular,1,True
+refuse,refused,refused,menolak,B1,communication,regular,1,True
+relax,relaxed,relaxed,bersantai,A2,daily,regular,1,True
+release,released,released,melepaskan/merilis,B1,media,regular,1,True
+remember,remembered,remembered,mengingat,A1,daily,regular,1,True
+repair,repaired,repaired,memperbaiki,A2,work,regular,1,True
+repeat,repeated,repeated,mengulangi,A2,education,regular,1,True
+reply,replied,replied,membalas,A2,communication,regular,1,True
+report,reported,reported,melaporkan,B1,work,regular,1,True
+require,required,required,memerlukan,B1,academic,regular,1,True
+rest,rested,rested,beristirahat,A1,daily,regular,1,True
+return,returned,returned,kembali/mengembalikan,A2,travel,regular,1,True
+save,saved,saved,menyelamatkan/menyimpan,A1,technology,regular,1,True
+search,searched,searched,mencari,A2,technology,regular,1,True
+seem,seemed,seemed,tampak,A2,daily,regular,1,True
+share,shared,shared,berbagi,A2,social,regular,1,True
+shop,shoped,shoped,berbelanja,A1,business,regular,1,True
+shout,shouted,shouted,berteriak,A2,communication,regular,1,True
+smile,smiled,smiled,tersenyum,A1,emotion,regular,1,True
+snow,snowed,snowed,turun salju,A1,weather,regular,1,True
+solve,solved,solved,memecahkan/menyelesaikan,B1,academic,regular,1,True
+sound,sounded,sounded,terdengar,A1,sense,regular,1,True
+start,started,started,memulai,A1,daily,regular,1,True
+stay,stayed,stayed,tinggal/menetap,A1,travel,regular,1,True
+stop,stopped,stopped,berhenti/menghentikan,A1,daily,regular,1,True
+study,studied,studied,belajar,A1,education,regular,1,True
+suggest,suggested,suggested,menyarankan,A2,communication,regular,1,True
+support,supported,supported,mendukung,A2,social,regular,1,True
+talk,talked,talked,berbicara,A1,communication,regular,1,True
+taste,tasted,tasted,merasakan/terasa,A2,food,regular,1,True
+thank,thanked,thanked,berterima kasih,A1,social,regular,1,True
+touch,touched,touched,menyentuh,A1,sense,regular,1,True
+train,trained,trained,melatih,A2,sport,regular,1,True
+travel,travelled,travelled,bepergian,A1,travel,regular,1,True
+treat,treated,treated,memperlakukan/merawat,B1,health,regular,1,True
+trust,trusted,trusted,mempercayai,A2,emotion,regular,1,True
+try,tried,tried,mencoba,A1,daily,regular,1,True
+turn,turned,turned,berbelok/mengubah,A1,daily,regular,1,True
+use,used,used,menggunakan,A1,daily,regular,1,True
+visit,visited,visited,mengunjungi,A1,travel,regular,1,True
+wait,waited,waited,menunggu,A1,daily,regular,1,True
+walk,walked,walked,berjalan,A1,daily,regular,1,True
+want,wanted,wanted,menginginkan,A1,daily,regular,1,True
+wash,washed,washed,mencuci,A1,daily,regular,1,True
+watch,watched,watched,menonton/mengawasi,A1,media,regular,1,True
+welcome,welcomed,welcomed,menyambut,A2,social,regular,1,True
+wish,wished,wished,berharap,A2,emotion,regular,1,True
+work,worked,worked,bekerja,A1,work,regular,1,True
+worry,worried,worried,khawatir,A2,emotion,regular,1,True
+yell,yelled,yelled,berteriak,B1,communication,regular,1,True
+analyze,analyzed,analyzed,menganalisis,B2,academic,regular,1,True
+approve,approved,approved,menyetujui,B1,work,regular,1,True
+assess,assessed,assessed,menilai,B2,academic,regular,1,True
+assist,assisted,assisted,membantu,B1,work,regular,1,True
+calculate,calculated,calculated,menghitung,B1,academic,regular,1,True
+classify,classified,classified,mengklasifikasikan,B2,academic,regular,1,True
+communicate,communicated,communicated,berkomunikasi,B1,communication,regular,1,True
+compete,competed,competed,bersaing,B1,business,regular,1,True
+concentrate,concentrated,concentrated,berkonsentrasi,B1,education,regular,1,True
+conclude,concluded,concluded,menyimpulkan,B2,academic,regular,1,True
+conduct,conducted,conducted,melakukan/mengadakan,B2,academic,regular,1,True
+consist,consisted,consisted,terdiri,B1,academic,regular,1,True
+consult,consulted,consulted,berkonsultasi,B2,work,regular,1,True
+contain,contained,contained,mengandung/berisi,B1,academic,regular,1,True
+contribute,contributed,contributed,berkontribusi,B2,work,regular,1,True
+convert,converted,converted,mengubah/mengonversi,B1,technology,regular,1,True
+coordinate,coordinated,coordinated,mengoordinasikan,B2,work,regular,1,True
+debate,debated,debated,berdebat,B2,academic,regular,1,True
+define,defined,defined,mendefinisikan,B1,academic,regular,1,True
+demonstrate,demonstrated,demonstrated,menunjukkan/mendemonstrasikan,B2,academic,regular,1,True
+detect,detected,detected,mendeteksi,B2,technology,regular,1,True
+determine,determined,determined,menentukan,B2,academic,regular,1,True
+differentiate,differentiated,differentiated,membedakan,B2,academic,regular,1,True
+distribute,distributed,distributed,mendistribusikan,B1,business,regular,1,True
+document,documented,documented,mendokumentasikan,B1,work,regular,1,True
+dominate,dominated,dominated,mendominasi,B2,business,regular,1,True
+eliminate,eliminated,eliminated,menghilangkan,B2,work,regular,1,True
+emphasize,emphasized,emphasized,menekankan,B2,academic,regular,1,True
+enable,enabled,enabled,memungkinkan,B1,technology,regular,1,True
+estimate,estimated,estimated,memperkirakan,B1,academic,regular,1,True
+evaluate,evaluated,evaluated,mengevaluasi,B2,academic,regular,1,True
+expand,expanded,expanded,memperluas,B1,business,regular,1,True
+export,exported,exported,mengekspor,B1,business,regular,1,True
+import,imported,imported,mengimpor,B1,business,regular,1,True
+implement,implemented,implemented,menerapkan,B2,technology,regular,1,True
+imply,implied,implied,menyiratkan,B2,academic,regular,1,True
+indicate,indicated,indicated,menunjukkan,B1,academic,regular,1,True
+influence,influenced,influenced,memengaruhi,B1,social,regular,1,True
+install,installed,installed,memasang/menginstal,B1,technology,regular,1,True
+integrate,integrated,integrated,mengintegrasikan,B2,technology,regular,1,True
+interpret,interpreted,interpreted,menafsirkan,B2,academic,regular,1,True
+invest,invested,invested,berinvestasi,B1,finance,regular,1,True
+investigate,investigated,investigated,menyelidiki,B2,law,regular,1,True
+maintain,maintained,maintained,memelihara,B1,work,regular,1,True
+monitor,monitored,monitored,memantau,B1,technology,regular,1,True
+negotiate,negotiated,negotiated,bernegosiasi,B2,business,regular,1,True
+obtain,obtained,obtained,memperoleh,B2,academic,regular,1,True
+participate,participated,participated,berpartisipasi,B1,social,regular,1,True
+perform,performed,performed,melakukan/tampil,B1,work,regular,1,True
+predict,predicted,predicted,memprediksi,B2,academic,regular,1,True
+prioritize,prioritized,prioritized,memprioritaskan,B2,work,regular,1,True
+process,processed,processed,memproses,B1,technology,regular,1,True
+propose,proposed,proposed,mengusulkan,B2,work,regular,1,True
+publish,published,published,menerbitkan,B1,media,regular,1,True
+purchase,purchased,purchased,membeli,B1,business,regular,1,True
+recommend,recommended,recommended,merekomendasikan,B1,communication,regular,1,True
+register,registered,registered,mendaftar,A2,work,regular,1,True
+reject,rejected,rejected,menolak,B1,communication,regular,1,True
+represent,represented,represented,mewakili,B1,work,regular,1,True
+request,requested,requested,meminta,A2,work,regular,1,True
+resolve,resolved,resolved,menyelesaikan,B2,work,regular,1,True
+respond,responded,responded,menanggapi,A2,communication,regular,1,True
+review,reviewed,reviewed,meninjau,B1,work,regular,1,True
+select,selected,selected,memilih,A2,work,regular,1,True
+separate,separated,separated,memisahkan,A2,daily,regular,1,True
+specify,specified,specified,menentukan secara spesifik,B2,work,regular,1,True
+submit,submitted,submitted,mengirimkan/menyerahkan,B1,work,regular,1,True
+summarize,summarized,summarized,merangkum,B1,education,regular,1,True
+transform,transformed,transformed,mengubah,B2,technology,regular,1,True
+transfer,transfered,transfered,memindahkan/mentransfer,B1,business,regular,1,True
+update,updated,updated,memperbarui,B1,technology,regular,1,True
+verify,verified,verified,memverifikasi,B2,technology,regular,1,True
+visualize,visualized,visualized,memvisualisasikan,B2,academic,regular,1,True
+program,programed,programed,memprogram,B1,technology,regular,1,True
+test,tested,tested,menguji,A2,education,regular,1,True
+discover,discovered,discovered,menemukan,B1,academic,regular,1,True
+format,formated,formated,memformat,B1,technology,regular,1,True
+group,grouped,grouped,mengelompokkan,A2,work,regular,1,True
+charge,charged,charged,menagih/mengisi daya,A2,business,regular,1,True
+price,priced,priced,memberi harga,B1,business,regular,1,True
+react,reacted,reacted,bereaksi,A2,communication,regular,1,True
+rate,rated,rated,menilai,B1,business,regular,1,True
+state,stated,stated,menyatakan,B1,communication,regular,1,True
+direct,directed,directed,mengarahkan,B1,work,regular,1,True
+judge,judged,judged,menilai/menghakimi,B1,law,regular,1,True
+label,labeled,labeled,memberi label,A2,work,regular,1,True
+place,placed,placed,menempatkan,A2,daily,regular,1,True
+pronounce,pronounced,pronounced,mengucapkan,A2,communication,regular,1,True
+spell,spelled,spelled,mengeja,A1,education,regular,1,True
+activate,activated,activated,mengaktifkan,B1,technology,regular,1,True
+code,coded,coded,membuat kode,B1,technology,regular,1,True
+compose,composed,composed,menyusun/mengarang,B2,art,regular,1,True
+compress,compressed,compressed,memampatkan,B2,technology,regular,1,True
+construct,constructed,constructed,membangun,B2,work,regular,1,True
+energize,energized,energized,memberi energi,B2,health,regular,1,True
+escalate,escalated,escalated,meningkatkan/memanas,B2,work,regular,1,True
+hydrate,hydrated,hydrated,menghidrasi,B2,health,regular,1,True
+limit,limited,limited,membatasi,B1,work,regular,1,True
+regulate,regulated,regulated,mengatur,B2,law,regular,1,True
+stabilize,stabilized,stabilized,menstabilkan,B2,work,regular,1,True
+arm,armed,armed,mempersenjatai,B2,law,regular,1,True
+assemble,assembled,assembled,merakit,B1,work,regular,1,True
+like,liked,liked,menyukai,A1,emotion,regular,1,True
+obey,obeyed,obeyed,mematuhi,B1,law,regular,1,True
+qualify,qualified,qualified,memenuhi syarat,B1,work,regular,1,True
+satisfy,satisfied,satisfied,memuaskan,B1,emotion,regular,1,True
+author,authored,authored,menulis/mengarang,B2,media,regular,1,True
+exist,existed,existed,ada/eksis,A2,daily,regular,1,True
+host,hosted,hosted,menjadi tuan rumah,B1,social,regular,1,True
+operate,operated,operated,mengoperasikan,B1,work,regular,1,True
+ordinate,ordinated,ordinated,mengatur koordinat,C1,academic,regular,1,True
+sponsor,sponsored,sponsored,mensponsori,B2,business,regular,1,True
+book,booked,booked,memesan,A2,travel,regular,1,True
+heat,heated,heated,memanaskan,A2,food,regular,1,True
+view,viewed,viewed,melihat,A2,media,regular,1,True
+bid,bided,bided,menawar,B2,business,regular,1,True
+class,classed,classed,mengelompokkan,B2,academic,regular,1,True
+distance,distanced,distanced,menjauhkan,B2,sport,regular,1,True
+number,numbered,numbered,memberi nomor,A2,work,regular,1,True
+rank,ranked,ranked,memberi peringkat,B1,work,regular,1,True
+smart,smarted,smarted,mengakali,B2,social,regular,1,True
+source,sourced,sourced,mencari sumber,B2,business,regular,1,True
+vote,voted,voted,memilih dalam pemungutan suara,B1,social,regular,1,True
+weigh,weighed,weighed,menimbang,A2,daily,regular,1,True
+block,blocked,blocked,memblokir,A2,technology,regular,1,True
+box,boxed,boxed,memasukkan ke kotak,A2,daily,regular,1,True
+clip,cliped,cliped,menjepit/memotong,B1,daily,regular,1,True
+fasten,fastened,fastened,mengencangkan,B1,daily,regular,1,True
+hook,hooked,hooked,mengaitkan,B1,daily,regular,1,True
+pack,packed,packed,mengemas,A2,travel,regular,1,True
+plug,pluged,pluged,mencolokkan,A2,technology,regular,1,True
+roll,rolled,rolled,menggulung,A2,daily,regular,1,True
+seal,sealed,sealed,menyegel,B1,daily,regular,1,True
+tie,tied,tied,mengikat,A2,daily,regular,1,True
+wrap,wraped,wraped,membungkus,A2,daily,regular,1,True
+commit,committed,committed,berkomitmen,B1,work,regular,1,True
+permit,permitted,permitted,mengizinkan,B1,law,regular,1,True
+control,controlled,controlled,mengendalikan,B1,work,regular,1,True
+regret,regretted,regretted,menyesal,B1,emotion,regular,1,True
+occur,occurred,occurred,terjadi,B1,academic,regular,1,True
+refer,referred,referred,merujuk,B1,academic,regular,1,True
+readjust,readjusted,readjusted,kembali menyesuaikan,B2,general,regular,1,True
+reapply,reapplied,reapplied,kembali melamar/menerapkan,B2,general,regular,1,True
+rearrange,rearranged,rearranged,kembali mengatur,B2,general,regular,1,True
+rebuild,rebuilt,rebuilt,kembali membangun,A1,work,irregular,1,True
+recalculate,recalculated,recalculated,kembali menghitung,B2,general,regular,1,True
+recheck,rechecked,rechecked,kembali memeriksa,B2,general,regular,1,True
+reclassify,reclassified,reclassified,kembali mengklasifikasikan,B2,general,regular,1,True
+reconnect,reconnected,reconnected,kembali menghubungkan,B2,general,regular,1,True
+reconsider,reconsidered,reconsidered,kembali mempertimbangkan,B2,general,regular,1,True
+recount,recounted,recounted,kembali menghitung,B2,general,regular,1,True
+recreate,recreated,recreated,kembali menciptakan,B2,general,regular,1,True
+redefine,redefined,redefined,kembali mendefinisikan,B2,general,regular,1,True
+redesign,redesigned,redesigned,kembali merancang,B2,general,regular,1,True
+redevelop,redeveloped,redeveloped,kembali mengembangkan,B2,general,regular,1,True
+rediscover,rediscovered,rediscovered,kembali menemukan,B2,general,regular,1,True
+rediscuss,rediscussed,rediscussed,kembali mendiskusikan,B2,general,regular,1,True
+redistribute,redistributed,redistributed,kembali mendistribusikan,B2,general,regular,1,True
+reeducate,reeducated,reeducated,kembali mendidik,B2,general,regular,1,True
+reenter,reentered,reentered,kembali masuk,B2,general,regular,1,True
+reevaluate,reevaluated,reevaluated,kembali mengevaluasi,B2,general,regular,1,True
+reexamine,reexamined,reexamined,kembali memeriksa,B2,general,regular,1,True
+reexport,reexported,reexported,kembali mengekspor,B2,general,regular,1,True
+reformat,reformated,reformated,kembali memformat,B2,general,regular,1,True
+regroup,regrouped,regrouped,kembali mengelompokkan,B2,general,regular,1,True
+reimport,reimported,reimported,kembali mengimpor,B2,general,regular,1,True
+reinstall,reinstalled,reinstalled,kembali memasang/menginstal,B2,general,regular,1,True
+reintegrate,reintegrated,reintegrated,kembali mengintegrasikan,B2,general,regular,1,True
+reinterpret,reinterpreted,reinterpreted,kembali menafsirkan,B2,general,regular,1,True
+reinvestigate,reinvestigated,reinvestigated,kembali menyelidiki,B2,general,regular,1,True
+rejoin,rejoined,rejoined,kembali bergabung,B2,general,regular,1,True
+reload,reloaded,reloaded,kembali memuat,B2,general,regular,1,True
+remeasure,remeasured,remeasured,kembali mengukur,B2,general,regular,1,True
+rename,renamed,renamed,kembali menamai,B2,general,regular,1,True
+reopen,reopened,reopened,kembali membuka,B2,general,regular,1,True
+reorder,reordered,reordered,kembali memesan/memerintah,B2,general,regular,1,True
+reorganize,reorganized,reorganized,kembali mengorganisasi,B2,general,regular,1,True
+repaint,repainted,repainted,kembali melukis/mengecat,B2,general,regular,1,True
+replan,replaned,replaned,kembali merencanakan,B2,general,regular,1,True
+replay,replayed,replayed,kembali bermain,B2,general,regular,1,True
+reprint,reprinted,reprinted,kembali mencetak,B2,general,regular,1,True
+reprocess,reprocessed,reprocessed,kembali memproses,B2,general,regular,1,True
+reprogram,reprogramed,reprogramed,kembali memprogram,B2,general,regular,1,True
+rerecord,rerecorded,rerecorded,kembali merekam,B2,general,regular,1,True
+rereview,rereviewed,rereviewed,kembali meninjau,B2,general,regular,1,True
+research,researched,researched,kembali mencari,B2,general,regular,1,True
+reselect,reselected,reselected,kembali memilih,B2,general,regular,1,True
+resend,resent,resent,kembali mengirim,A1,daily,irregular,1,True
+restart,restarted,restarted,kembali memulai,B2,general,regular,1,True
+resubmit,resubmited,resubmited,kembali mengirimkan/menyerahkan,B2,general,regular,1,True
+retest,retested,retested,kembali menguji,B2,general,regular,1,True
+retrain,retrained,retrained,kembali melatih,B2,general,regular,1,True
+reuse,reused,reused,kembali menggunakan,B2,general,regular,1,True
+revisit,revisited,revisited,kembali mengunjungi,B2,general,regular,1,True
+rewrite,rewrote,rewritten,kembali menulis,A1,education,irregular,1,True
+overact,overacted,overacted,terlalu bertindak/berakting,B2,general,regular,1,True
+overanalyze,overanalyzed,overanalyzed,terlalu menganalisis,B2,general,regular,1,True
+overcharge,overcharged,overcharged,terlalu menagih/mengisi daya,B2,general,regular,1,True
+overcook,overcooked,overcooked,terlalu memasak,B2,general,regular,1,True
+overestimate,overestimated,overestimated,terlalu memperkirakan,B2,general,regular,1,True
+overexplain,overexplained,overexplained,terlalu menjelaskan,B2,general,regular,1,True
+overload,overloaded,overloaded,terlalu memuat,B2,general,regular,1,True
+overlook,overlooked,overlooked,terlalu melihat/tampak,B2,general,regular,1,True
+overpay,overpayed,overpayed,terlalu membayar,B2,general,regular,1,True
+overplan,overplaned,overplaned,terlalu merencanakan,B2,general,regular,1,True
+overplay,overplayed,overplayed,terlalu bermain,B2,general,regular,1,True
+overprice,overpriced,overpriced,terlalu memberi harga,B2,general,regular,1,True
+overreact,overreacted,overreacted,terlalu bereaksi,B2,general,regular,1,True
+oversleep,overslept,overslept,terlalu tidur,A1,daily,irregular,1,True
+overspend,overspended,overspended,terlalu menghabiskan/membelanjakan,B2,general,regular,1,True
+overstudy,overstudied,overstudied,terlalu belajar,B2,general,regular,1,True
+overthink,overthought,overthought,terlalu berpikir,A1,daily,irregular,1,True
+overtrain,overtrained,overtrained,terlalu melatih,B2,general,regular,1,True
+overuse,overused,overused,terlalu menggunakan,B2,general,regular,1,True
+overwork,overworked,overworked,terlalu bekerja,B2,general,regular,1,True
+undercook,undercooked,undercooked,kurang memasak,B2,general,regular,1,True
+underestimate,underestimated,underestimated,kurang memperkirakan,B2,general,regular,1,True
+underpay,underpayed,underpayed,kurang membayar,B2,general,regular,1,True
+underperform,underperformed,underperformed,kurang melakukan/tampil,B2,general,regular,1,True
+underprice,underpriced,underpriced,kurang memberi harga,B2,general,regular,1,True
+underrate,underrated,underrated,kurang menilai,B2,general,regular,1,True
+underreport,underreported,underreported,kurang melaporkan,B2,general,regular,1,True
+undersell,undersold,undersold,kurang menjual,A1,business,irregular,1,True
+underspend,underspended,underspended,kurang menghabiskan/membelanjakan,B2,general,regular,1,True
+understate,understated,understated,kurang menyatakan,B2,general,regular,1,True
+understudy,understudied,understudied,kurang belajar,B2,general,regular,1,True
+underuse,underused,underused,kurang menggunakan,B2,general,regular,1,True
+undervalue,undervalued,undervalued,kurang value,B2,general,regular,1,True
+misapply,misapplied,misapplied,salah melamar/menerapkan,B2,general,regular,1,True
+miscalculate,miscalculated,miscalculated,salah menghitung,B2,general,regular,1,True
+misclassify,misclassified,misclassified,salah mengklasifikasikan,B2,general,regular,1,True
+miscommunicate,miscommunicated,miscommunicated,salah berkomunikasi,B2,general,regular,1,True
+miscount,miscounted,miscounted,salah menghitung,B2,general,regular,1,True
+misdirect,misdirected,misdirected,salah mengarahkan,B2,general,regular,1,True
+mishandle,mishandled,mishandled,salah menangani,B2,general,regular,1,True
+misinform,misinformed,misinformed,salah menginformasikan,B2,general,regular,1,True
+misinterpret,misinterpreted,misinterpreted,salah menafsirkan,B2,general,regular,1,True
+misjudge,misjudged,misjudged,salah menilai/menghakimi,B2,general,regular,1,True
+mislabel,mislabeled,mislabeled,salah memberi label,B2,general,regular,1,True
+mislead,misled,misled,salah memimpin,A2,work,irregular,1,True
+mismanage,mismanaged,mismanaged,salah mengelola,B2,general,regular,1,True
+misplace,misplaced,misplaced,salah menempatkan,B2,general,regular,1,True
+mispronounce,mispronounced,mispronounced,salah mengucapkan,B2,general,regular,1,True
+misread,misread,misread,salah membaca,A1,education,irregular,1,True
+misremember,misremembered,misremembered,salah mengingat,B2,general,regular,1,True
+misreport,misreported,misreported,salah melaporkan,B2,general,regular,1,True
+misspell,misspelled,misspelled,salah mengeja,B2,general,regular,1,True
+misstate,misstated,misstated,salah menyatakan,B2,general,regular,1,True
+misunderstand,misunderstood,misunderstood,salah memahami,A1,education,irregular,1,True
+misuse,misused,misused,salah menggunakan,B2,general,regular,1,True
+deactivate,deactivated,deactivated,mengurangi/menghapus mengaktifkan,B2,general,regular,1,True
+declassify,declassified,declassified,mengurangi/menghapus mengklasifikasikan,B2,general,regular,1,True
+decode,decoded,decoded,mengurangi/menghapus membuat kode,B2,general,regular,1,True
+decompose,decomposed,decomposed,mengurangi/menghapus menyusun/mengarang,B2,general,regular,1,True
+decompress,decompressed,decompressed,mengurangi/menghapus memampatkan,B2,general,regular,1,True
+deconstruct,deconstructed,deconstructed,mengurangi/menghapus membangun,B2,general,regular,1,True
+deemphasize,deemphasized,deemphasized,mengurangi/menghapus menekankan,B2,general,regular,1,True
+deenergize,deenergized,deenergized,mengurangi/menghapus memberi energi,B2,general,regular,1,True
+deescalate,deescalated,deescalated,mengurangi/menghapus meningkatkan/memanas,B2,general,regular,1,True
+deform,deformed,deformed,mengurangi/menghapus membentuk,B2,general,regular,1,True
+dehydrate,dehydrated,dehydrated,mengurangi/menghapus menghidrasi,B2,general,regular,1,True
+deinstall,deinstalled,deinstalled,mengurangi/menghapus memasang/menginstal,B2,general,regular,1,True
+delimit,delimited,delimited,mengurangi/menghapus membatasi,B2,general,regular,1,True
+deregulate,deregulated,deregulated,mengurangi/menghapus mengatur,B2,general,regular,1,True
+deselect,deselected,deselected,mengurangi/menghapus memilih,B2,general,regular,1,True
+destabilize,destabilized,destabilized,mengurangi/menghapus menstabilkan,B2,general,regular,1,True
+devalue,devalued,devalued,mengurangi/menghapus value,B2,general,regular,1,True
+disagree,disagreed,disagreed,tidak/berlawanan dengan setuju,B2,general,regular,1,True
+disallow,disallowed,disallowed,tidak/berlawanan dengan mengizinkan,B2,general,regular,1,True
+disapprove,disapproved,disapproved,tidak/berlawanan dengan menyetujui,B2,general,regular,1,True
+disarm,disarmed,disarmed,tidak/berlawanan dengan mempersenjatai,B2,general,regular,1,True
+disassemble,disassembled,disassembled,tidak/berlawanan dengan merakit,B2,general,regular,1,True
+disconnect,disconnected,disconnected,tidak/berlawanan dengan menghubungkan,B2,general,regular,1,True
+discontinue,discontinued,discontinued,tidak/berlawanan dengan melanjutkan,B2,general,regular,1,True
+dislike,disliked,disliked,tidak/berlawanan dengan menyukai,B2,general,regular,1,True
+disobey,disobeyed,disobeyed,tidak/berlawanan dengan mematuhi,B2,general,regular,1,True
+disorganize,disorganized,disorganized,tidak/berlawanan dengan mengorganisasi,B2,general,regular,1,True
+displace,displaced,displaced,tidak/berlawanan dengan menempatkan,B2,general,regular,1,True
+disqualify,disqualified,disqualified,tidak/berlawanan dengan memenuhi syarat,B2,general,regular,1,True
+disrespect,disrespected,disrespected,tidak/berlawanan dengan respect,B2,general,regular,1,True
+dissatisfy,dissatisfied,dissatisfied,tidak/berlawanan dengan memuaskan,B2,general,regular,1,True
+distrust,distrusted,distrusted,tidak/berlawanan dengan mempercayai,B2,general,regular,1,True
+coauthor,coauthored,coauthored,bersama-sama menulis/mengarang,B2,general,regular,1,True
+cocreate,cocreated,cocreated,bersama-sama menciptakan,B2,general,regular,1,True
+codevelop,codeveloped,codeveloped,bersama-sama mengembangkan,B2,general,regular,1,True
+coexist,coexisted,coexisted,bersama-sama ada/eksis,B2,general,regular,1,True
+cofound,cofounded,cofounded,bersama-sama mendirikan,B2,general,regular,1,True
+cohost,cohosted,cohosted,bersama-sama menjadi tuan rumah,B2,general,regular,1,True
+comanage,comanaged,comanaged,bersama-sama mengelola,B2,general,regular,1,True
+cooperate,cooperated,cooperated,bersama-sama mengoperasikan,B2,general,regular,1,True
+coown,coowned,coowned,bersama-sama memiliki,B2,general,regular,1,True
+coproduce,coproduced,coproduced,bersama-sama menghasilkan,B2,general,regular,1,True
+cosign,cosigned,cosigned,bersama-sama sign,B2,general,regular,1,True
+cosponsor,cosponsored,cosponsored,bersama-sama mensponsori,B2,general,regular,1,True
+cowrite,cowrote,cowritten,bersama-sama menulis,A1,education,irregular,1,True
+prearrange,prearranged,prearranged,sebelumnya mengatur,B2,general,regular,1,True
+prebook,prebooked,prebooked,sebelumnya memesan,B2,general,regular,1,True
+precalculate,precalculated,precalculated,sebelumnya menghitung,B2,general,regular,1,True
+precook,precooked,precooked,sebelumnya memasak,B2,general,regular,1,True
+predefine,predefined,predefined,sebelumnya mendefinisikan,B2,general,regular,1,True
+predetermine,predetermined,predetermined,sebelumnya menentukan,B2,general,regular,1,True
+preheat,preheated,preheated,sebelumnya memanaskan,B2,general,regular,1,True
+preload,preloaded,preloaded,sebelumnya memuat,B2,general,regular,1,True
+preorder,preordered,preordered,sebelumnya memesan/memerintah,B2,general,regular,1,True
+prepay,prepayed,prepayed,sebelumnya membayar,B2,general,regular,1,True
+preplan,preplaned,preplaned,sebelumnya merencanakan,B2,general,regular,1,True
+prerecord,prerecorded,prerecorded,sebelumnya merekam,B2,general,regular,1,True
+preregister,preregistered,preregistered,sebelumnya mendaftar,B2,general,regular,1,True
+preselect,preselected,preselected,sebelumnya memilih,B2,general,regular,1,True
+preset,preseted,preseted,sebelumnya mengatur/meletakkan,B2,general,regular,1,True
+pretest,pretested,pretested,sebelumnya menguji,B2,general,regular,1,True
+preview,previewed,previewed,sebelumnya melihat,B2,general,regular,1,True
+prewash,prewashed,prewashed,sebelumnya mencuci,B2,general,regular,1,True
+outbid,outbided,outbided,lebih baik/lebih banyak daripada menawar,B2,general,regular,1,True
+outclass,outclassed,outclassed,lebih baik/lebih banyak daripada mengelompokkan,B2,general,regular,1,True
+outdistance,outdistanced,outdistanced,lebih baik/lebih banyak daripada menjauhkan,B2,general,regular,1,True
+outdo,outdid,outdone,lebih baik/lebih banyak daripada melakukan,A1,daily,irregular,1,True
+outgrow,outgrew,outgrown,lebih baik/lebih banyak daripada tumbuh,A1,nature,irregular,1,True
+outlast,outlasted,outlasted,lebih baik/lebih banyak daripada bertahan,B2,general,regular,1,True
+outlive,outlived,outlived,lebih baik/lebih banyak daripada tinggal/hidup,B2,general,regular,1,True
+outnumber,outnumbered,outnumbered,lebih baik/lebih banyak daripada memberi nomor,B2,general,regular,1,True
+outperform,outperformed,outperformed,lebih baik/lebih banyak daripada melakukan/tampil,B2,general,regular,1,True
+outplay,outplayed,outplayed,lebih baik/lebih banyak daripada bermain,B2,general,regular,1,True
+outrank,outranked,outranked,lebih baik/lebih banyak daripada memberi peringkat,B2,general,regular,1,True
+outrun,outran,outrun,lebih baik/lebih banyak daripada berlari/menjalankan,A1,daily,irregular,1,True
+outsell,outsold,outsold,lebih baik/lebih banyak daripada menjual,A1,business,irregular,1,True
+outshine,outshone,outshone,lebih baik/lebih banyak daripada bersinar,B1,nature,irregular,1,True
+outsmart,outsmarted,outsmarted,lebih baik/lebih banyak daripada mengakali,B2,general,regular,1,True
+outsource,outsourced,outsourced,lebih baik/lebih banyak daripada mencari sumber,B2,general,regular,1,True
+outspend,outspended,outspended,lebih baik/lebih banyak daripada menghabiskan/membelanjakan,B2,general,regular,1,True
+outvote,outvoted,outvoted,lebih baik/lebih banyak daripada memilih dalam pemungutan suara,B2,general,regular,1,True
+outweigh,outweighed,outweighed,lebih baik/lebih banyak daripada menimbang,B2,general,regular,1,True
+outwork,outworked,outworked,lebih baik/lebih banyak daripada bekerja,B2,general,regular,1,True
+unblock,unblocked,unblocked,membatalkan/membuka memblokir,B2,general,regular,1,True
+unbox,unboxed,unboxed,membatalkan/membuka memasukkan ke kotak,B2,general,regular,1,True
+unclip,uncliped,uncliped,membatalkan/membuka menjepit/memotong,B2,general,regular,1,True
+uncover,uncovered,uncovered,membatalkan/membuka menutupi,B2,general,regular,1,True
+undress,undressed,undressed,membatalkan/membuka berpakaian/memakaikan,B2,general,regular,1,True
+unfasten,unfastened,unfastened,membatalkan/membuka mengencangkan,B2,general,regular,1,True
+unfold,unfolded,unfolded,membatalkan/membuka melipat,B2,general,regular,1,True
+unfreeze,unfroze,unfrozen,membatalkan/membuka membeku,A2,weather,irregular,1,True
+unhook,unhooked,unhooked,membatalkan/membuka mengaitkan,B2,general,regular,1,True
+uninstall,uninstalled,uninstalled,membatalkan/membuka memasang/menginstal,B2,general,regular,1,True
+unlearn,unlearned/learnt,unlearned/learnt,membatalkan/membuka belajar,A1,education,irregular,1,True
+unload,unloaded,unloaded,membatalkan/membuka memuat,B2,general,regular,1,True
+unlock,unlocked,unlocked,membatalkan/membuka mengunci,B2,general,regular,1,True
+unpack,unpacked,unpacked,membatalkan/membuka mengemas,B2,general,regular,1,True
+unplug,unpluged,unpluged,membatalkan/membuka mencolokkan,B2,general,regular,1,True
+unroll,unrolled,unrolled,membatalkan/membuka menggulung,B2,general,regular,1,True
+unseal,unsealed,unsealed,membatalkan/membuka menyegel,B2,general,regular,1,True
+untie,untied,untied,membatalkan/membuka mengikat,B2,general,regular,1,True
+unwrap,unwraped,unwraped,membatalkan/membuka membungkus,B2,general,regular,1,True
+add up,added up,added up,masuk akal/menjumlahkan,B1,daily,phrasal,1,True
+ask around,asked around,asked around,bertanya ke banyak orang,B1,communication,phrasal,1,True
+back up,backed up,backed up,mendukung/mencadangkan,B1,technology,phrasal,1,True
+blow up,blew up,blown up,meledakkan/membesar,B1,action,phrasal,1,True
+break down,broke down,broken down,rusak/merinci,B1,daily,phrasal,1,True
+break in,broke in,broken in,membobol/menyela,B2,law,phrasal,1,True
+break out,broke out,broken out,pecah/terjadi tiba-tiba,B2,news,phrasal,1,True
+bring up,brought up,brought up,mengangkat topik/membesarkan,B1,communication,phrasal,1,True
+call back,called back,called back,menelpon kembali,A2,communication,phrasal,1,True
+call off,called off,called off,membatalkan,B1,work,phrasal,1,True
+calm down,calmed down,calmed down,menenangkan diri,A2,emotion,phrasal,1,True
+carry on,carried on,carried on,melanjutkan,B1,daily,phrasal,1,True
+carry out,carried out,carried out,melaksanakan,B1,work,phrasal,1,True
+check in,checked in,checked in,check-in/mendaftar masuk,A2,travel,phrasal,1,True
+check out,checked out,checked out,memeriksa/keluar hotel,A2,travel,phrasal,1,True
+come across,came across,come across,menemukan secara tidak sengaja,B1,daily,phrasal,1,True
+come back,came back,come back,kembali,A2,travel,phrasal,1,True
+come in,came in,come in,masuk,A2,daily,phrasal,1,True
+come out,came out,come out,keluar/terbit,A2,media,phrasal,1,True
+count on,counted on,counted on,mengandalkan,B1,social,phrasal,1,True
+cut down,cut down,cut down,mengurangi,B1,health,phrasal,1,True
+deal with,dealt with,dealt with,menangani,B1,work,phrasal,1,True
+dress up,dressed up,dressed up,berdandan,A2,daily,phrasal,1,True
+drop by,dropped by,dropped by,mampir,B1,social,phrasal,1,True
+eat out,ate out,eaten out,makan di luar,A2,food,phrasal,1,True
+end up,ended up,ended up,akhirnya menjadi/berakhir,B1,daily,phrasal,1,True
+fall apart,fell apart,fallen apart,hancur/berantakan,B2,daily,phrasal,1,True
+fall down,fell down,fallen down,jatuh,A2,daily,phrasal,1,True
+figure out,figured out,figured out,memahami/menemukan solusi,B1,education,phrasal,1,True
+fill in,filled in,filled in,mengisi,A2,work,phrasal,1,True
+find out,found out,found out,mengetahui,A2,daily,phrasal,1,True
+get along,got along,gotten/got along,rukun/bergaul baik,B1,social,phrasal,1,True
+get back,got back,gotten/got back,kembali/mendapatkan kembali,A2,daily,phrasal,1,True
+get in,got in,gotten/got in,masuk,A2,travel,phrasal,1,True
+get off,got off,gotten/got off,turun dari kendaraan,A2,travel,phrasal,1,True
+get on,got on,gotten/got on,naik kendaraan,A2,travel,phrasal,1,True
+get over,got over,gotten/got over,pulih/mengatasi,B1,health,phrasal,1,True
+get up,got up,gotten/got up,bangun,A1,daily,phrasal,1,True
+give back,gave back,given back,mengembalikan,A2,daily,phrasal,1,True
+give in,gave in,given in,menyerah,B2,communication,phrasal,1,True
+give up,gave up,given up,menyerah,A2,daily,phrasal,1,True
+go ahead,went ahead,gone ahead,melanjutkan/mempersilakan,B1,communication,phrasal,1,True
+go back,went back,gone back,kembali,A2,travel,phrasal,1,True
+go on,went on,gone on,berlanjut,A2,daily,phrasal,1,True
+go out,went out,gone out,pergi keluar,A2,social,phrasal,1,True
+grow up,grew up,grown up,tumbuh dewasa,A2,daily,phrasal,1,True
+hand in,handed in,handed in,menyerahkan,A2,education,phrasal,1,True
+hang out,hung out,hung out,nongkrong,A2,social,phrasal,1,True
+hold on,held on,held on,menunggu/bertahan,A2,communication,phrasal,1,True
+keep on,kept on,kept on,terus melakukan,B1,daily,phrasal,1,True
+let down,let down,let down,mengecewakan,B1,emotion,phrasal,1,True
+log in,logged in,logged in,masuk akun,A2,technology,phrasal,1,True
+log out,logged out,logged out,keluar akun,A2,technology,phrasal,1,True
+look after,looked after,looked after,merawat/menjaga,B1,health,phrasal,1,True
+look for,looked for,looked for,mencari,A1,daily,phrasal,1,True
+look up,looked up,looked up,mencari informasi,A2,technology,phrasal,1,True
+make up,made up,made up,mengarang/berdamai/merias,B1,daily,phrasal,1,True
+move on,moved on,moved on,melanjutkan hidup,B1,emotion,phrasal,1,True
+pass away,passed away,passed away,meninggal dunia,B1,health,phrasal,1,True
+pick up,picked up,picked up,mengambil/menjemput,A2,daily,phrasal,1,True
+point out,pointed out,pointed out,menunjukkan/menegaskan,B1,communication,phrasal,1,True
+put away,put away,put away,menyimpan/merapikan,A2,daily,phrasal,1,True
+put off,put off,put off,menunda,B1,work,phrasal,1,True
+put on,put on,put on,memakai,A2,daily,phrasal,1,True
+run into,ran into,run into,bertemu tanpa sengaja,B1,social,phrasal,1,True
+set up,set up,set up,menyiapkan/mendirikan,B1,work,phrasal,1,True
+show up,showed up,shown/showed up,muncul/hadir,A2,social,phrasal,1,True
+shut down,shut down,shut down,mematikan/menutup,B1,technology,phrasal,1,True
+sit down,sat down,sat down,duduk,A1,daily,phrasal,1,True
+stand up,stood up,stood up,berdiri,A1,daily,phrasal,1,True
+take off,took off,taken off,lepas landas/melepas,A2,travel,phrasal,1,True
+take over,took over,taken over,mengambil alih,B2,business,phrasal,1,True
+think over,thought over,thought over,memikirkan matang-matang,B1,daily,phrasal,1,True
+throw away,threw away,thrown away,membuang,A2,daily,phrasal,1,True
+try on,tried on,tried on,mencoba pakaian,A2,shopping,phrasal,1,True
+turn down,turned down,turned down,menolak/mengecilkan,B1,communication,phrasal,1,True
+turn off,turned off,turned off,mematikan,A2,technology,phrasal,1,True
+turn on,turned on,turned on,menyalakan,A2,technology,phrasal,1,True
+wake up,woke up,woken up,bangun/membangunkan,A1,daily,phrasal,1,True
+work out,worked out,worked out,berolahraga/berhasil,A2,sport,phrasal,1,True
+access,accessed,accessed,mengakses,A2,technology,regular,1,True
+account,accounted,accounted,menjelaskan/memperhitungkan,B2,business,regular,1,True
+accuse,accused,accused,menuduh,B2,law,regular,1,True
+adapt,adapted,adapted,beradaptasi/menyesuaikan,B1,work,regular,1,True
+address,addressed,addressed,menangani/menyapa,B1,communication,regular,1,True
+administer,administered,administered,mengelola/memberikan,B2,work,regular,1,True
+advertise,advertised,advertised,mengiklankan,B1,business,regular,1,True
+advocate,advocated,advocated,menganjurkan/mendukung,B2,law,regular,1,True
+allocate,allocated,allocated,mengalokasikan,B2,business,regular,1,True
+announce,announced,announced,mengumumkan,A2,communication,regular,1,True
+anticipate,anticipated,anticipated,mengantisipasi,B2,work,regular,1,True
+appeal,appealed,appealed,mengajukan banding/menarik,B2,law,regular,1,True
+appoint,appointed,appointed,menunjuk/mengangkat,B2,work,regular,1,True
+appreciate,appreciated,appreciated,menghargai,B1,emotion,regular,1,True
+approach,approached,approached,mendekati,B1,daily,regular,1,True
+arise,arose,arisen,muncul/timbul,B2,academic,irregular,1,True
+assign,assigned,assigned,menugaskan,B1,work,regular,1,True
+assume,assumed,assumed,menganggap/mengasumsikan,B2,academic,regular,1,True
+attach,attached,attached,melampirkan/menempelkan,B1,technology,regular,1,True
+attend,attended,attended,menghadiri,A2,social,regular,1,True
+attract,attracted,attracted,menarik,B1,business,regular,1,True
+audit,audited,audited,mengaudit,B2,finance,regular,1,True
+authorize,authorized,authorized,memberi wewenang,B2,law,regular,1,True
+automate,automated,automated,mengotomatisasi,B2,technology,regular,1,True
+await,awaited,awaited,menunggu,B2,formal,regular,1,True
+base,based,based,mendasarkan,B1,academic,regular,1,True
+benefit,benefited,benefited,menguntungkan,B1,business,regular,1,True
+bind,bound,bound,mengikat,B2,law,irregular,1,True
+blend,blended,blended,mencampur,B1,food,regular,1,True
+boost,boosted,boosted,meningkatkan,B1,business,regular,1,True
+branch,branched,branched,bercabang,B2,technology,regular,1,True
+brief,briefed,briefed,memberi pengarahan singkat,B2,work,regular,1,True
+browse,browsed,browsed,menjelajah,A2,technology,regular,1,True
+budget,budgeted,budgeted,menganggarkan,B1,finance,regular,1,True
+campaign,campaigned,campaigned,berkampanye,B2,social,regular,1,True
+capture,captured,captured,menangkap/merekam,B1,media,regular,1,True
+care,cared,cared,peduli/merawat,A1,health,regular,1,True
+cater,catered,catered,menyediakan layanan makanan,B2,business,regular,1,True
+challenge,challenged,challenged,menantang,B1,work,regular,1,True
+characterize,characterized,characterized,mencirikan,B2,academic,regular,1,True
+chat,chated,chated,mengobrol,A1,communication,regular,1,True
+cheer,cheered,cheered,bersorak/menyemangati,A2,emotion,regular,1,True
+circulate,circulated,circulated,beredar/mengedarkan,B2,health,regular,1,True
+cite,cited,cited,mengutip,B2,academic,regular,1,True
+claim,claimed,claimed,mengklaim,B1,law,regular,1,True
+clarify,clarified,clarified,mengklarifikasi,B1,communication,regular,1,True
+click,clicked,clicked,mengklik,A1,technology,regular,1,True
+coach,coached,coached,melatih,B1,sport,regular,1,True
+collapse,collapsed,collapsed,runtuh,B1,action,regular,1,True
+collaborate,collaborated,collaborated,berkolaborasi,B2,work,regular,1,True
+combine,combined,combined,menggabungkan,B1,work,regular,1,True
+comfort,comforted,comforted,menghibur/menenangkan,B1,emotion,regular,1,True
+command,commanded,commanded,memerintah,B1,technology,regular,1,True
+comment,commented,commented,berkomentar,A2,communication,regular,1,True
+commission,commissioned,commissioned,menugaskan/memesan,B2,business,regular,1,True
+compile,compiled,compiled,mengompilasi/menyusun,B2,technology,regular,1,True
+complement,complemented,complemented,melengkapi,B2,academic,regular,1,True
+comply,complied,complied,mematuhi,B2,law,regular,1,True
+conceal,concealed,concealed,menyembunyikan,B2,law,regular,1,True
+concede,conceded,conceded,mengakui/menyerah,B2,communication,regular,1,True
+conceive,conceived,conceived,membayangkan/mengandung,B2,academic,regular,1,True
+concern,concerned,concerned,berkaitan/mengkhawatirkan,B1,emotion,regular,1,True
+condition,conditioned,conditioned,mengkondisikan,B2,health,regular,1,True
+confess,confessed,confessed,mengaku,B2,law,regular,1,True
+configure,configured,configured,mengonfigurasi,B2,technology,regular,1,True
+confuse,confused,confused,membingungkan,A2,emotion,regular,1,True
+congratulate,congratulated,congratulated,mengucapkan selamat,B1,social,regular,1,True
+conserve,conserved,conserved,melestarikan,B2,nature,regular,1,True
+consolidate,consolidated,consolidated,mengkonsolidasikan,B2,business,regular,1,True
+constitute,constituted,constituted,merupakan/membentuk,C1,academic,regular,1,True
+constrain,constrained,constrained,membatasi,B2,academic,regular,1,True
+contract,contracted,contracted,mengontrak/menyusut,B2,business,regular,1,True
+contrast,contrasted,contrasted,membandingkan perbedaan,B2,academic,regular,1,True
+convince,convinced,convinced,meyakinkan,B1,communication,regular,1,True
+cope,coped,coped,mengatasi,B2,health,regular,1,True
+correct,corrected,corrected,memperbaiki,A2,education,regular,1,True
+correspond,corresponded,corresponded,berkorespondensi/sesuai,B2,communication,regular,1,True
+counsel,counseled,counseled,menasihati,B2,health,regular,1,True
+craft,crafted,crafted,membuat dengan keterampilan,B2,art,regular,1,True
+crash,crashed,crashed,menabrak/rusak,A2,technology,regular,1,True
+criticize,criticized,criticized,mengkritik,B1,communication,regular,1,True
+cross,crossed,crossed,menyeberang,A1,travel,regular,1,True
+cultivate,cultivated,cultivated,membudidayakan/mengembangkan,B2,nature,regular,1,True
+customize,customized,customized,menyesuaikan,B2,technology,regular,1,True
+cycle,cycled,cycled,bersepeda/berputar,A2,sport,regular,1,True
+debug,debuged,debuged,men-debug,B2,technology,regular,1,True
+declare,declared,declared,menyatakan,B2,law,regular,1,True
+decline,declined,declined,menurun/menolak,B1,business,regular,1,True
+decorate,decorated,decorated,menghias,A2,daily,regular,1,True
+dedicate,dedicated,dedicated,mendedikasikan,B2,work,regular,1,True
+defer,defered,defered,menunda,B2,work,regular,1,True
+delete,deleted,deleted,menghapus,A2,technology,regular,1,True
+delegate,delegated,delegated,mendelegasikan,B2,work,regular,1,True
+depict,depicted,depicted,menggambarkan,B2,art,regular,1,True
+deposit,deposited,deposited,menyetor,B1,finance,regular,1,True
+derive,derived,derived,berasal/menurunkan,B2,academic,regular,1,True
+deserve,deserved,deserved,pantas mendapatkan,B1,emotion,regular,1,True
+diagnose,diagnosed,diagnosed,mendiagnosis,B2,health,regular,1,True
+differ,differed,differed,berbeda,B2,academic,regular,1,True
+disable,disabled,disabled,menonaktifkan,B1,technology,regular,1,True
+discourage,discouraged,discouraged,mencegah/mematahkan semangat,B2,communication,regular,1,True
+display,displayed,displayed,menampilkan,A2,technology,regular,1,True
+dispose,disposed,disposed,membuang/mengatur,B2,daily,regular,1,True
+distinguish,distinguished,distinguished,membedakan,B2,academic,regular,1,True
+disturb,disturbed,disturbed,mengganggu,B1,social,regular,1,True
+donate,donated,donated,menyumbang,B1,social,regular,1,True
+download,downloaded,downloaded,mengunduh,A2,technology,regular,1,True
+draft,drafted,drafted,menyusun draf,B1,work,regular,1,True
+drag,draged,draged,menyeret,A2,technology,regular,1,True
+drain,drained,drained,menguras,B1,daily,regular,1,True
+edit,edited,edited,menyunting,A2,media,regular,1,True
+elect,elected,elected,memilih/memilih secara resmi,B2,social,regular,1,True
+embed,embeded,embeded,menanamkan/menyematkan,B2,technology,regular,1,True
+emit,emited,emited,memancarkan,B2,science,regular,1,True
+emerge,emerged,emerged,muncul,B2,academic,regular,1,True
+encode,encoded,encoded,mengodekan,B2,technology,regular,1,True
+endure,endured,endured,bertahan,B2,emotion,regular,1,True
+enforce,enforced,enforced,menegakkan,B2,law,regular,1,True
+engage,engaged,engaged,terlibat/melibatkan,B1,work,regular,1,True
+enhance,enhanced,enhanced,meningkatkan,B2,work,regular,1,True
+enroll,enrolled,enrolled,mendaftar,B1,education,regular,1,True
+ensure,ensured,ensured,memastikan,B1,work,regular,1,True
+equip,equiped,equiped,melengkapi,B1,work,regular,1,True
+erase,erased,erased,menghapus,A2,education,regular,1,True
+establish,established,established,mendirikan/menetapkan,B2,business,regular,1,True
+evolve,evolved,evolved,berkembang,B2,nature,regular,1,True
+exceed,exceeded,exceeded,melebihi,B2,business,regular,1,True
+exclude,excluded,excluded,mengecualikan,B2,academic,regular,1,True
+execute,executed,executed,mengeksekusi/melaksanakan,B2,technology,regular,1,True
+exercise,exercised,exercised,berolahraga/melatih,A2,health,regular,1,True
+exhibit,exhibited,exhibited,memamerkan/menunjukkan,B2,art,regular,1,True
+experience,experienced,experienced,mengalami,A2,daily,regular,1,True
+expire,expired,expired,kedaluwarsa/berakhir,B1,business,regular,1,True
+extend,extended,extended,memperpanjang,B1,work,regular,1,True
+extract,extracted,extracted,mengekstrak/mengambil,B2,technology,regular,1,True
+facilitate,facilitated,facilitated,memfasilitasi,B2,work,regular,1,True
+fade,faded,faded,memudar,B1,art,regular,1,True
+favor,favored,favored,mendukung/lebih menyukai,B1,emotion,regular,1,True
+feature,featured,featured,menampilkan,B1,media,regular,1,True
+finance,financed,financed,membiayai,B2,finance,regular,1,True
+focus,focused,focused,berfokus,A2,education,regular,1,True
+forecast,forecasted,forecasted,meramalkan,B2,weather,regular,1,True
+formulate,formulated,formulated,merumuskan,B2,academic,regular,1,True
+fund,funded,funded,mendanai,B2,finance,regular,1,True
+govern,governed,governed,memerintah/mengatur,B2,law,regular,1,True
+grant,granted,granted,memberikan/mengabulkan,B2,law,regular,1,True
+highlight,highlighted,highlighted,menyoroti,B1,work,regular,1,True
+hire,hired,hired,mempekerjakan,B1,work,regular,1,True
+illustrate,illustrated,illustrated,mengilustrasikan,B2,academic,regular,1,True
+impose,imposed,imposed,memberlakukan,B2,law,regular,1,True
+inspire,inspired,inspired,menginspirasi,B1,emotion,regular,1,True
+instruct,instructed,instructed,menginstruksikan,B1,education,regular,1,True
+insure,insured,insured,mengasuransikan,B2,finance,regular,1,True
+intend,intended,intended,bermaksud,B1,communication,regular,1,True
+interact,interacted,interacted,berinteraksi,B1,social,regular,1,True
+interview,interviewed,interviewed,mewawancarai,A2,work,regular,1,True
+introduce,introduced,introduced,memperkenalkan,A2,social,regular,1,True
+invent,invented,invented,menemukan/menciptakan,B1,technology,regular,1,True
+justify,justified,justified,membenarkan/menjustifikasi,B2,academic,regular,1,True
+launch,launched,launched,meluncurkan,B1,business,regular,1,True
+license,licensed,licensed,memberi lisensi,B2,law,regular,1,True
+link,linked,linked,menghubungkan,A2,technology,regular,1,True
+locate,located,located,menemukan lokasi,B1,travel,regular,1,True
+manufacture,manufactured,manufactured,memproduksi,B2,business,regular,1,True
+map,maped,maped,memetakan,B1,technology,regular,1,True
+motivate,motivated,motivated,memotivasi,B1,emotion,regular,1,True
+navigate,navigated,navigated,menavigasi,B1,travel,regular,1,True
+nominate,nominated,nominated,menominasikan,B2,social,regular,1,True
+notify,notified,notified,memberi tahu,B1,communication,regular,1,True
+observe,observed,observed,mengamati,B1,science,regular,1,True
+optimize,optimized,optimized,mengoptimalkan,B2,technology,regular,1,True
+outline,outlined,outlined,menguraikan garis besar,B2,academic,regular,1,True
+overcome,overcame,overcome,mengatasi,B1,emotion,irregular,1,True
+package,packaged,packaged,mengemas,B1,business,regular,1,True
+pause,paused,paused,menjeda,A2,technology,regular,1,True
+perceive,perceived,perceived,memahami/merasakan,B2,sense,regular,1,True
+persuade,persuaded,persuaded,membujuk,B1,communication,regular,1,True
+phase,phased,phased,melakukan bertahap,B2,work,regular,1,True
+photograph,photographed,photographed,memotret,A2,media,regular,1,True
+pitch,pitched,pitched,mempresentasikan/menawarkan,B2,business,regular,1,True
+preserve,preserved,preserved,melestarikan,B1,nature,regular,1,True
+profile,profiled,profiled,membuat profil,B2,technology,regular,1,True
+prohibit,prohibited,prohibited,melarang,B2,law,regular,1,True
+promote,promoted,promoted,mempromosikan,B1,business,regular,1,True
+quote,quoted,quoted,mengutip,B1,communication,regular,1,True
+recover,recovered,recovered,pulih/memulihkan,B1,health,regular,1,True
+recruit,recruited,recruited,merekrut,B2,work,regular,1,True
+recycle,recycled,recycled,mendaur ulang,A2,nature,regular,1,True
+redirect,redirected,redirected,mengarahkan ulang,B2,technology,regular,1,True
+reinforce,reinforced,reinforced,memperkuat,B2,work,regular,1,True
+relate,related,related,berhubungan/mengaitkan,B1,communication,regular,1,True
+remind,reminded,reminded,mengingatkan,A2,communication,regular,1,True
+render,rendered,rendered,merender/menyajikan,B2,technology,regular,1,True
+replace,replaced,replaced,mengganti,A2,work,regular,1,True
+reserve,reserved,reserved,memesan/menyisihkan,A2,travel,regular,1,True
+resist,resisted,resisted,menolak/bertahan,B2,law,regular,1,True
+restore,restored,restored,memulihkan,B1,technology,regular,1,True
+resume,resumed,resumed,melanjutkan,B2,work,regular,1,True
+retrieve,retrieved,retrieved,mengambil kembali,B2,technology,regular,1,True
+reveal,revealed,revealed,mengungkapkan,B1,communication,regular,1,True
+revise,revised,revised,merevisi,B1,education,regular,1,True
+rotate,rotated,rotated,memutar,B1,technology,regular,1,True
+schedule,scheduled,scheduled,menjadwalkan,A2,work,regular,1,True
+screen,screened,screened,menyaring/memeriksa,B2,work,regular,1,True
+secure,secured,secured,mengamankan,B1,technology,regular,1,True
+simulate,simulated,simulated,mensimulasikan,B2,technology,regular,1,True
+sort,sorted,sorted,menyortir,A2,technology,regular,1,True
+stream,streamed,streamed,menyiarkan streaming,B1,media,regular,1,True
+subscribe,subscribed,subscribed,berlangganan,B1,technology,regular,1,True
+suspend,suspended,suspended,menangguhkan,B2,law,regular,1,True
+sync,synced,synced,menyinkronkan,B1,technology,regular,1,True
+target,targeted,targeted,menargetkan,B1,business,regular,1,True
+track,tracked,tracked,melacak,B1,technology,regular,1,True
+transmit,transmited,transmited,mengirimkan,B2,technology,regular,1,True
+upgrade,upgraded,upgraded,meningkatkan versi,B1,technology,regular,1,True
+upload,uploaded,uploaded,mengunggah,A2,technology,regular,1,True
+validate,validated,validated,memvalidasi,B2,technology,regular,1,True
+volunteer,volunteered,volunteered,menjadi sukarelawan,B1,social,regular,1,True
+withdraw,withdrew,withdrawn,menarik diri/menarik uang,B2,finance,irregular,1,True
+witness,witnessed,witnessed,menyaksikan,B1,law,regular,1,True
+reaccept,reaccepted,reaccepted,kembali menerima,B2,social,regular,1,True
+overaccept,overaccepted,overaccepted,terlalu menerima,B2,social,regular,1,True
+underaccept,underaccepted,underaccepted,kurang menerima,B2,social,regular,1,True
+misaccept,misaccepted,misaccepted,salah menerima,B2,social,regular,1,True
+preaccept,preaccepted,preaccepted,sebelumnya menerima,B2,social,regular,1,True
+postaccept,postaccepted,postaccepted,setelahnya menerima,B2,social,regular,1,True
+coaccept,coaccepted,coaccepted,bersama-sama menerima,B2,social,regular,1,True
+counteraccept,counteraccepted,counteraccepted,melawan menerima,B2,social,regular,1,True
+autoaccept,autoaccepted,autoaccepted,secara otomatis menerima,B2,social,regular,1,True
+microaccept,microaccepted,microaccepted,secara kecil menerima,B2,social,regular,1,True
+reachieve,reachieved,reachieved,kembali mencapai,B2,work,regular,1,True
+overachieve,overachieved,overachieved,terlalu mencapai,B2,work,regular,1,True
+underachieve,underachieved,underachieved,kurang mencapai,B2,work,regular,1,True
+misachieve,misachieved,misachieved,salah mencapai,B2,work,regular,1,True
+preachieve,preachieved,preachieved,sebelumnya mencapai,B2,work,regular,1,True
+postachieve,postachieved,postachieved,setelahnya mencapai,B2,work,regular,1,True
+coachieve,coachieved,coachieved,bersama-sama mencapai,B2,work,regular,1,True
+counterachieve,counterachieved,counterachieved,melawan mencapai,B2,work,regular,1,True
+autoachieve,autoachieved,autoachieved,secara otomatis mencapai,B2,work,regular,1,True
+microachieve,microachieved,microachieved,secara kecil mencapai,B2,work,regular,1,True
+underact,underacted,underacted,kurang bertindak/berakting,B2,art,regular,1,True
+misact,misacted,misacted,salah bertindak/berakting,B2,art,regular,1,True
+preact,preacted,preacted,sebelumnya bertindak/berakting,B2,art,regular,1,True
+postact,postacted,postacted,setelahnya bertindak/berakting,B2,art,regular,1,True
+coact,coacted,coacted,bersama-sama bertindak/berakting,B2,art,regular,1,True
+counteract,counteracted,counteracted,melawan bertindak/berakting,B2,art,regular,1,True
+autoact,autoacted,autoacted,secara otomatis bertindak/berakting,B2,art,regular,1,True
+microact,microacted,microacted,secara kecil bertindak/berakting,B2,art,regular,1,True
